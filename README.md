@@ -32,4 +32,4 @@ Got a request link from us (`https://we.tl/r-…`)? Choose **SEND → REQUEST**,
 
 ---
 
-Made by [Take5 Digital](https://take5digital.ca). WeUpload is an independent app. It isn't affiliated with or endorsed by WeTransfer, and it works with your own WeTransfer account. *Screenshots use sample data.*
+WeUpload is an independent app. It isn't affiliated with or endorsed by WeTransfer, and it works with your own WeTransfer account. *Screenshots use sample data.*
