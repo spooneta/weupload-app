@@ -28,7 +28,7 @@ macOS 15 or newer, on Apple silicon or Intel. Free.
 2. Open it. The first time, macOS says it can't verify the developer. Go to **System Settings → Privacy & Security → Open Anyway**.
 3. Click **SIGN IN TO WETRANSFER**. Use your WeTransfer account, or just your email address: WeTransfer emails you a code.
 
-Got a request link from us (`https://we.tl/r-…`)? Choose **SEND → REQUEST**, paste the link and drop your files. The one-page **Sending files to Take5** guide on the release page walks you through it.
+Got a request link from us (`https://we.tl/r-…`)? Choose **SEND → REQUEST**, paste the link and drop your files. The one-page **Sending files to Take5** guide on the release page walks you through it (en español: **Enviar archivos a Take5**).
 
 ---
 
