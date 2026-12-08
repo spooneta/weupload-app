@@ -2,7 +2,7 @@
 
 **A Mac app for WeTransfer, built for big files.** Uploads and downloads pick up where they left off, and every uploaded file is checksum-verified.
 
-### [⬇ Download WeUpload 1.0.2](https://github.com/spooneta/weupload-app/releases/latest)
+### [⬇ Download WeUpload 1.0.3](https://github.com/spooneta/weupload-app/releases/latest)
 
 macOS 15 or newer, on Apple silicon or Intel. Free.
 
@@ -24,7 +24,7 @@ macOS 15 or newer, on Apple silicon or Intel. Free.
 
 ## Get started
 
-1. Download **WeUpload-1.0.2.zip** from the [latest release](https://github.com/spooneta/weupload-app/releases/latest), unzip it and drag **WeUpload** into **Applications**.
+1. Download **WeUpload-1.0.3.zip** from the [latest release](https://github.com/spooneta/weupload-app/releases/latest), unzip it and drag **WeUpload** into **Applications**.
 2. Open it. The first time, macOS says it can't verify the developer. Go to **System Settings → Privacy & Security → Open Anyway**.
 3. Click **SIGN IN TO WETRANSFER**. Use your WeTransfer account, or just your email address: WeTransfer emails you a code.
 
